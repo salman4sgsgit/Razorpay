@@ -1,0 +1,6 @@
+{
+  "name": "Razorpay Test Dashboard",
+  "description": "Simulated Razorpay login and payments dashboard for testing workflows with no real money involved.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
